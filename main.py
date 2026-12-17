@@ -40,4 +40,4 @@ def F(n,d):
 def S(n):
  d={};F(n,d);return prod((p**(e+1)-1)//(p-1)for p,e in d.items())
 f=L('/input')[0]
-open('/output/'+f[:-2]+'out','w').write('\n'.join(map(lambda x:str(S(int(x))),open('/input/'+f,'rb').read().split()[1:]))+'\n')
+open('/output/'+f[:-2]+'out','w').write('\n'.join(str(S(int(x)))for x in open('/input/'+f,'rb').read().split()[1:])+'\n')
